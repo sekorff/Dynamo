@@ -93,3 +93,5 @@ ENV/
 # Plaene mit M&P-Plankopf (Logo, eingebettete Schrift) werden nicht eingecheckt
 *_schema.pdf
 *_listen.pdf
+# Sitzungsexport enthaelt Plaene mit M&P-Logo und Schrift
+Gegensprechanlage/Gegensprechanlage-Sitzung.zip
